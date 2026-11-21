@@ -1,0 +1,17 @@
+paper-orchestra (Claude Code plugin)
+
+This plugin is a derivative work of PaperOrchestra
+(https://github.com/google-research/paper-orchestra), Copyright 2026 Google LLC,
+licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Changes from the original:
+- The Python/Gemini/OpenAI pipeline was re-implemented as Claude Code subagents and skills
+  (agents/*.md, skills/write-paper/SKILL.md). Agent instructions are adapted from the
+  original prompts in methods/prompts/ and autoraters/agent_review.py.
+- Literature discovery uses Claude's web search; verification uses OpenAlex first and
+  Semantic Scholar second (skills/write-paper/scripts/verify_citations.py, adapted from
+  utils/scholar_utils.py and methods/agents/literature_review_agent.py).
+- Figures are produced with matplotlib for both plots and diagrams (no image model).
+- LaTeX compilation and checks were rewritten (compile_latex.py, check_paper.py).
+- The LaTeX templates in skills/write-paper/templates/ are copied unchanged from the
+  original repository; their style files remain under their own conference licenses.

@@ -1,0 +1,8 @@
+{
+  "name": "paper-orchestra",
+  "version": "0.1.0",
+  "description": "Multi-agent research-paper writer on Claude, adapted from Google Research's PaperOrchestra: outline, verified literature review, matplotlib figures, section writing and reviewer-scored refinement into a LaTeX paper.",
+  "author": { "name": "rorcoder999" },
+  "license": "Apache-2.0",
+  "keywords": ["research", "paper", "latex", "academic-writing", "multi-agent"]
+}

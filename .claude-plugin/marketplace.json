@@ -1,0 +1,14 @@
+{
+  "name": "paper-orchestra-claude",
+  "owner": {
+    "name": "rorcoder999"
+  },
+  "plugins": [
+    {
+      "name": "paper-orchestra",
+      "source": "./plugin",
+      "description": "Multi-agent research-paper writer on Claude (outline, verified citations, figures, writing, review-driven refinement)."
+    }
+  ],
+  "description": "PaperOrchestra multi-agent paper writer for Claude Code"
+}
